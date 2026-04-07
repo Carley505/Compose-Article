@@ -1,0 +1,1 @@
+I want to learn without AI, strictly, don't make any suggestions.
